@@ -3,6 +3,7 @@
 <div align="center">
 <img width="140" height="121" alt="Logo" src="https://github.com/user-attachments/assets/c7073ddf-150e-49a8-814f-43b6bf131bf6" />
 </div>
+
 Extração e estruturação automatizada de dados de notas fiscais (NF-e, NFC-e e NFS-e) com Inteligência Artificial.
 
 Protótipo do TCC *"Aplicação de Técnicas de Inteligência Artificial no Processamento e Estruturação Automatizada de Dados de Documentos Fiscais"* — FATEC Praia Grande, CST em Análise e Desenvolvimento de Sistemas.
