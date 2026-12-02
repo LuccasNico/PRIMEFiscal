@@ -2,6 +2,10 @@
 
 Extração e estruturação automatizada de dados de notas fiscais (NF-e, NFC-e e NFS-e) com Inteligência Artificial.
 
+<img width="991" height="508" alt="image" src="https://github.com/user-attachments/assets/fa9bb684-ed91-47f4-9adb-6e69af3d889e" />
+
+<img width="870" height="974" alt="image" src="https://github.com/user-attachments/assets/a9db4a5a-7230-4831-8831-3fb9a94ad57e" />
+
 Protótipo do TCC *"Aplicação de Técnicas de Inteligência Artificial no Processamento e Estruturação Automatizada de Dados de Documentos Fiscais"* — FATEC Praia Grande, CST em Análise e Desenvolvimento de Sistemas.
 
 O usuário envia PDFs de notas fiscais, que entram em uma fila e são lidos um por vez por um modelo de IA. O modelo identifica o tipo do documento e extrai os dados. Em seguida, os dados são conferidos com regras fiscais (dígitos verificadores, somas) e ficam disponíveis em JSON. Depois de conferir a nota, o usuário a salva no banco de notas, que guarda o JSON e os mesmos dados em tabelas relacionais, prontos para consultas, ERPs ou outros sistemas.
